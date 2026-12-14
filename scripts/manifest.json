@@ -1,0 +1,12 @@
+{
+  ".gitignore": "b4ed26802141c71ef54a3474e8c28af8f7a94a9fea301940fe63e339c536d94e",
+  "CHANGELOG.md": "f45abc0e4158a9c9789ee24dce844916353e87e63ae75676b46b0f18fc0be6bb",
+  "CONTRIBUTING.md": "6aa29b8f50987f45d0eb8996d19e1d27216a23b0ee76998ed59a11c689663cfb",
+  "LICENSE": "df13f635f475fc8c41ddc4ddba79a610b8a70f5e0a33e56aa3949988691b84cb",
+  "README.md": "c910735a254a82e7472eacfaa2affe294de49d9bc1d32c517bbd6843955f02a1",
+  "SKILL.md": "eed018c59473f9eedbad1d5594828cd174fbbdba61b32ee0cbc220ceb1fe9329",
+  "examples/example-plan.md": "a4465b0c05396d335d31f0c70ce6d34b91db533e90c7a4839eac843e39b4d981",
+  "references/plan-files.md": "ca7a8975f3fddd0fbf101d576d89a5479c07aeabaef9b30d81bc993aad5929c9",
+  "references/plan-template.md": "f40a8f1ebc3a9f6bfdba651932b8db459739f391c39ab0f1f7a0e3e748e6ef39",
+  "scripts/update.py": "ecfcdaf62c278866dc54d7304f1cb2009e3bcc7a1af37b2818dc362a11202526"
+}
